@@ -16,4 +16,5 @@ out/
 *.log
 *.tsbuildinfo
 .playwright-cli/
+.playwright-mcp/
 output/playwright/

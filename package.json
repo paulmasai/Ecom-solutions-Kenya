@@ -8,7 +8,11 @@
     "start": "serve out --no-clipboard",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "node --import tsx --test tests/*.test.mjs"
+    "test": "node --import tsx --test tests/*.test.mjs",
+    "dev:web": "next dev build-site -p 3001",
+    "build:web": "next build build-site --webpack",
+    "start:web": "serve build-site/out --listen 3001 --no-clipboard",
+    "typecheck:web": "tsc --noEmit -p build-site"
   },
   "dependencies": {
     "@radix-ui/react-slot": "latest",
